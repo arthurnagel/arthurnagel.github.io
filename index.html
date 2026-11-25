@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jump Jump</title>
+<meta name="description" content="Jump Jump: a bouncy one-finger arcade game for Android.">
+<style>
+:root{--ink:#1c2f5c;--paper:#fbf6e4;--line:rgba(80,120,200,.18);--blue:#3f86e8;--red:#e8504a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;font-family:Arial,Helvetica,sans-serif;color:var(--ink);
+ background:linear-gradient(90deg,transparent 8%,rgba(232,80,62,.45) 8%,rgba(232,80,62,.45) calc(8% + 2px),transparent calc(8% + 2px)),linear-gradient(var(--line) 1px,transparent 1px) 0 0/26px 26px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/26px 26px,var(--paper)}
+.card{width:min(420px,100%);background:#fffdf6;border:3px solid var(--ink);border-radius:20px 26px 22px 28px;box-shadow:6px 8px 0 rgba(28,47,92,.3);padding:28px 24px;text-align:center}
+h1{margin:6px 0 4px;font-size:44px;line-height:1;letter-spacing:2px}
+h1 .r{color:var(--red)}h1 .b{color:var(--blue)}
+p{margin:12px 0;font-size:16px;line-height:1.5;font-weight:600}
+.ball{width:34px;height:34px;border-radius:50%;margin:0 auto 4px;border:2px solid var(--ink);background:radial-gradient(circle at 35% 30%,#ff8a7a,#e8302a 60%,#a5150f)}
+.plat{width:90px;height:12px;margin:0 auto 14px;border:2px solid var(--ink);border-radius:6px;background:var(--blue)}
+a.btn{display:block;margin-top:16px;padding:14px;border:2.5px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);background:var(--blue);color:#fff;font-weight:800;font-size:17px;text-decoration:none}
+small{display:block;margin-top:18px;color:#53679a}
+</style>
+</head>
+<body>
+<main class="card">
+ <div class="ball"></div><div class="plat"></div>
+ <h1><span class="r">JUMP</span> <span class="b">JUMP</span></h1>
+ <p>A bouncy one-finger arcade game. Jump from platform to platform, dodge spikes and monsters, collect coins and unlock skins.</p>
+ <a class="btn" href="https://play.google.com/store/apps/details?id=com.jumpjump.game">Get it on Google Play</a>
+ <small>Developer website for the Jump Jump app.</small>
+</main>
+</body>
+</html>
